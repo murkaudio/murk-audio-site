@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-11-28T08:07:35.015Z",
+  "scraped_at": "2026-11-29T08:07:06.174Z",
   "source_engine": "podcast-charts.js",
   "extracted_metrics": {
     "Metric": {
@@ -18,7 +18,7 @@
       "rich_text": [
         {
           "text": {
-            "content": "Not yet charting as of Nov 28, 2026. Pre-launch. Top 10: "
+            "content": "Not yet charting as of Nov 29, 2026. Pre-launch. Top 10: #1 The Daily, #2 The Joe Rogan Experience, #3 Crime Junkie, #4 Dateline NBC, #5 Morbid, #6 Up First from NPR, #7 Pod Save America, #8 20/20, #9 48 Hours, #10 Stuff You Should Know"
           }
         }
       ]
@@ -34,7 +34,7 @@
     },
     "Last Updated": {
       "date": {
-        "start": "2026-11-28"
+        "start": "2026-11-29"
       }
     }
   }
