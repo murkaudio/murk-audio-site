@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-07T08:07:06.102Z",
+  "scraped_at": "2026-12-08T08:07:04.861Z",
   "source_engine": "podcast-charts.js",
   "extracted_metrics": {
     "Metric": {
@@ -18,7 +18,7 @@
       "rich_text": [
         {
           "text": {
-            "content": "Not yet charting as of Dec 7, 2026. Pre-launch. Top 10: #1 The Daily, #2 The Joe Rogan Experience, #3 Crime Junkie, #4 Dateline NBC, #5 Pod Save America, #6 Morbid, #7 The Rest Is History, #8 Up First from NPR, #9 This American Life, #10 20/20"
+            "content": "Not yet charting as of Dec 8, 2026. Pre-launch. Top 10: #1 The Daily, #2 Crime Junkie, #3 The Joe Rogan Experience, #4 Pardon My Take, #5 Morbid, #6 Dateline NBC, #7 Up First from NPR, #8 The Bill Simmons Podcast, #9 This American Life, #10 SmartLess"
           }
         }
       ]
@@ -34,7 +34,7 @@
     },
     "Last Updated": {
       "date": {
-        "start": "2026-12-07"
+        "start": "2026-12-08"
       }
     }
   }
