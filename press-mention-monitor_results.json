@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-10T08:06:01.789Z",
+  "scraped_at": "2026-12-11T08:06:04.087Z",
   "source_engine": "press-mention-monitor.js",
   "extracted_metrics": {
     "Metric": {
@@ -25,7 +25,7 @@
     },
     "Last Updated": {
       "date": {
-        "start": "2026-12-10"
+        "start": "2026-12-11"
       }
     }
   }
